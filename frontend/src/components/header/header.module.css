@@ -119,6 +119,9 @@
 
   .menuTitle {
     display: block;
+    font-family: var(--font-main);
+    font-weight: bold;
+    font-size: 18px;
   }
 
   .menu {

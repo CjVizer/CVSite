@@ -13,6 +13,8 @@
   --menu-border-radius: 40px;
   --menu-top-shadow: 0 4px 8px var(--color-peru);
   --menu-bottom-shadow: 0 -4px 8px var(--color-peru);
+
+  --burger-transition: all 0.2s ease;
 }
 
 * {

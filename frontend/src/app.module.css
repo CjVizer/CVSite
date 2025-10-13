@@ -1,0 +1,9 @@
+.mainContent {
+  width: 100%;
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  padding-block: 20px;
+  border-left: 1px dashed var(--color-dark-state-gray);
+  border-right: 1px dashed var(--color-dark-state-gray);
+}

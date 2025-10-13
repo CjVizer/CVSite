@@ -1,0 +1,46 @@
+:root {
+  --color-white-smoke: #e9e9eb;
+  --color-dark-gray: #9d9f9a;
+  --color-sandy-brown: #d18e40;
+  --color-peru: #cd804c;
+  --color-dark-state-gray: #2f3f44;
+  --color-light-black: #202020;
+  --color-middle-black: #101010;
+  --color-black: #000000;
+
+  --font-main: "Inter", serif;
+
+  --menu-border-radius: 40px;
+  --menu-top-shadow: 0 4px 8px var(--color-peru);
+  --menu-bottom-shadow: 0 -4px 8px var(--color-peru);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style: none;
+  user-select: none;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  padding-inline: 20px;
+  background-color: var(--color-middle-black);
+}
+
+#root {
+  min-height: 100vh;
+  width: 100%;
+  max-width: 960px;
+  display: flex;
+  flex-direction: column;
+}

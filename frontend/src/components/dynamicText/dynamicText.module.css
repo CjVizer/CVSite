@@ -1,0 +1,9 @@
+.dynamicText {
+  font-weight: bold;
+  color: var(--color-peru);
+}
+
+.cursor {
+  font-weight: bold;
+  color: var(--color-white-smoke);
+}

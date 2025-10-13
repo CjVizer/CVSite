@@ -1,0 +1,9 @@
+.footer {
+  display: flex;
+  width: 100%;
+  min-height: 56px;
+  background-color: var(--color-black);
+  box-shadow: var(--menu-bottom-shadow);
+  border-top-left-radius: var(--menu-border-radius);
+  border-top-right-radius: var(--menu-border-radius);
+}

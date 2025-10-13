@@ -1,0 +1,41 @@
+.mainPage {
+  width: 100%;
+  min-height: 100%;
+  display: flex;
+  gap: 40px;
+  padding-inline: 20px;
+  padding-block: 10px;
+  justify-content: center;
+  align-items: center;
+}
+
+.myPhoto,
+.greetingText {
+  width: 100%;
+}
+.myPhoto {
+  display: flex;
+  justify-content: flex-end;
+}
+.myPhoto img {
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+}
+
+.greetingText {
+  min-height: 160px;
+  font-family: var(--font-main);
+  font-size: 24px;
+  color: var(--color-white-smoke);
+}
+
+@media (max-width: 768px) {
+  .mainPage {
+    flex-direction: column;
+  }
+
+  .myPhoto {
+    justify-content: center;
+  }
+}

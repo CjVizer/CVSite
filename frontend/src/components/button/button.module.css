@@ -1,0 +1,19 @@
+.navButton {
+  display: flex;
+  justify-content: center;
+  padding-inline: 8px;
+  padding-block: 8px;
+  border-radius: 12px;
+  font-family: var(--font-main);
+  font-size: 16px;
+  color: var(--color-white-smoke);
+  transition: background-color 0.2s;
+}
+
+.navButton:hover {
+  background-color: var(--color-dark-gray);
+}
+
+.active {
+  background-color: var(--color-sandy-brown);
+}

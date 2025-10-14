@@ -17,7 +17,7 @@ const Header = () => {
   ];
 
   const currentLink = links.find((link) => link.to === location.pathname);
-  const currentPageTitle = currentLink ? currentLink.title : "Головна";
+  const currentPageTitle = currentLink ? currentLink.title : "";
 
   function getNavLinkClass({ isActive }: { isActive: boolean }) {
     return `${btn_s.navButton} ` + (isActive ? `${btn_s.active} ` : "");

@@ -1,12 +1,8 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import s from "./app.module.css";
+import { ROUTES } from "./routes";
 import Header from "./components/header/Header";
-import MainPage from "./components/pages/main/main";
-import AboutPage from "./components/pages/about/about";
-import ExperiencePage from "./components/pages/experience/experience";
-import SkillsPage from "./components/pages/skills/skills";
-import ProjectsPage from "./components/pages/projects/projects";
-import ContactsPage from "./components/pages/contacts/contacts";
+import NoPage from "./components/pages/noPage/noPage";
 import Footer from "./components/footer/Footer";
 
 function App() {
@@ -16,12 +12,10 @@ function App() {
         <Header />
         <main className={s.mainContent}>
           <Routes>
-            <Route path="/" element={<MainPage />} />
-            <Route path="/about" element={<AboutPage />} />
-            <Route path="/experience" element={<ExperiencePage />} />
-            <Route path="/skills" element={<SkillsPage />} />
-            <Route path="/projects" element={<ProjectsPage />} />
-            <Route path="/contacts" element={<ContactsPage />} />
+            {ROUTES.map(({ to, element }) => (
+              <Route path={to} element={element} />
+            ))}
+            <Route path="*" element={<NoPage />} />
           </Routes>
         </main>
         <Footer />

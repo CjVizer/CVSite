@@ -16,12 +16,12 @@ function App() {
         <Header />
         <main className={s.mainContent}>
           <Routes>
-            <Route path="/" element={<MainPage></MainPage>} />
-            <Route path="/about" element={<AboutPage></AboutPage>} />
-            <Route path="/experience" element={<ExperiencePage></ExperiencePage>} />
-            <Route path="/skills" element={<SkillsPage></SkillsPage>} />
-            <Route path="/projects" element={<ProjectsPage></ProjectsPage>} />
-            <Route path="/contacts" element={<ContactsPage></ContactsPage>} />
+            <Route path="/" element={<MainPage />} />
+            <Route path="/about" element={<AboutPage />} />
+            <Route path="/experience" element={<ExperiencePage />} />
+            <Route path="/skills" element={<SkillsPage />} />
+            <Route path="/projects" element={<ProjectsPage />} />
+            <Route path="/contacts" element={<ContactsPage />} />
           </Routes>
         </main>
         <Footer />

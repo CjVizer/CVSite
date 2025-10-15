@@ -1,0 +1,45 @@
+.section {
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  display: flex;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.headerMark {
+  transform: rotate(-90deg);
+  transition: transform 0.25s ease-in-out;
+}
+
+.active .headerMark {
+  transform: rotate(90deg);
+}
+
+.content {
+  max-height: 0;
+  overflow: clip;
+  display: flex;
+  font-size: 14px;
+  font-weight: normal;
+  transition: max-height 0.25s ease;
+}
+
+.active .content {
+  max-height: fit-content;
+}
+
+.content ul {
+  padding-block: 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding-left: 16px;
+}
+
+.content ul li {
+  display: flex;
+  gap: 6px;
+}
